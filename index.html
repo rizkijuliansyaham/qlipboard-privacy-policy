@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi QlipBoard</title>
+  <style>
+    :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#5c5c5c; --accent:#1e88e5; --border:#e2e2e2; --card:#f5f8fc; --maxw:820px; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#121416; --fg:#eae8e9; --muted:#a09a9c; --accent:#64b5f6; --border:#2a2f35; --card:#181c21; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65; font-size:16px;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    .wrap { max-width:var(--maxw); margin:0 auto; padding:32px 20px 72px; }
+    header { border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:8px; }
+    h1 { font-size:1.7rem; margin:0 0 4px; }
+    h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+    .muted { color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); }
+    ul { padding-left:22px; } li { margin:6px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 18px; margin:14px 0; }
+    .lang-toggle { display:inline-flex; border:1px solid var(--border); border-radius:999px; overflow:hidden; margin-top:14px; }
+    .lang-toggle button { border:0; background:transparent; color:var(--muted); padding:6px 16px; font-size:.9rem; cursor:pointer; }
+    .lang-toggle button.active { background:var(--accent); color:#fff; }
+    [data-lang] { display:none; } [data-lang].show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 data-lang="id" class="show">Kebijakan Privasi QlipBoard</h1>
+    <h1 data-lang="en">QlipBoard Privacy Policy</h1>
+    <div class="muted show" data-lang="id">com.devq.clipboard_q · Terakhir diperbarui: 12 Desember 2026</div>
+    <div class="muted" data-lang="en">com.devq.clipboard_q · Last updated: December 12, 2026</div>
+    <div class="lang-toggle">
+      <button id="btn-id" class="active" onclick="setLang('id')">Indonesia</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <section data-lang="id" class="show">
+    <h2>Ringkasan</h2>
+    <div class="card">
+      QlipBoard menyimpan riwayat clipboard <strong>sepenuhnya di perangkat kamu</strong>.
+      Isi clipboard <strong>tidak pernah diunggah</strong> ke server kami maupun pihak ketiga.
+    </div>
+
+    <h2>1. Isi Clipboard</h2>
+    <ul>
+      <li>Clipboard dibaca hanya saat kamu menekan tombol simpan di aplikasi, tombol simpan di panel bubble, tile Quick Settings, atau membagikan teks ke QlipBoard.</li>
+      <li>Teks disimpan di database lokal pada penyimpanan privat aplikasi. Cadangan otomatis Android dimatikan, jadi riwayat tidak ikut ke cadangan awan.</li>
+      <li>Item yang tampak rahasia (kode OTP, nomor kartu, token, kata sandi) dikenali di perangkat dan disamarkan di layar. Pengenalan ini berjalan lokal dan tidak mengirim apa pun.</li>
+      <li>Hapus satu item, hapus semua riwayat, atau uninstall aplikasi untuk menghapus data secara permanen.</li>
+    </ul>
+
+    <h2>2. Izin yang Dipakai</h2>
+    <ul>
+      <li><strong>Tampil di atas aplikasi lain</strong> untuk menampilkan bubble dan panel riwayat.</li>
+      <li><strong>Layanan aksesibilitas (opsional)</strong> hanya untuk mengetahui posisi keyboard agar bubble muncul di atas keyboard. QlipBoard tidak membaca teks layar, tidak membaca isi kolom input, dan tidak mengirim data apa pun dari layanan ini.</li>
+      <li><strong>Notifikasi</strong> untuk penanda bubble aktif dan informasi pembaruan.</li>
+      <li><strong>Internet</strong> untuk iklan, cek versi minimum, dan notifikasi.</li>
+    </ul>
+
+    <h2>3. Data yang Dikumpulkan Layanan Pihak Ketiga</h2>
+    <ul>
+      <li><strong>Google AdMob</strong> menayangkan iklan dan dapat memakai ID iklan perangkat, alamat IP, dan data interaksi iklan. Persetujuan diatur lewat formulir UMP (<em>Opsi Privasi</em> di Pengaturan bila tersedia).</li>
+      <li><strong>Firebase Analytics</strong> mencatat event pembukaan aplikasi dengan ID instalasi anonim, model perangkat, versi OS, dan versi aplikasi untuk statistik anonim.</li>
+      <li><strong>Firebase Remote Config dan Cloud Messaging</strong> untuk cek versi minimum dan notifikasi informasi atau pembaruan.</li>
+      <li><strong>Google Play</strong> untuk In-App Update dan In-App Review.</li>
+    </ul>
+
+    <h2>4. Anak-anak</h2>
+    <p>QlipBoard tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data pribadi anak.</p>
+
+    <h2>5. Kontak</h2>
+    <p>Pertanyaan tentang privasi: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+  </section>
+
+  <section data-lang="en">
+    <h2>Summary</h2>
+    <div class="card">
+      QlipBoard keeps your clipboard history <strong>entirely on your device</strong>.
+      Clipboard content is <strong>never uploaded</strong> to our servers or to third parties.
+    </div>
+
+    <h2>1. Clipboard Content</h2>
+    <ul>
+      <li>The clipboard is read only when you tap the save button in the app, the save button in the bubble panel, the Quick Settings tile, or share text to QlipBoard.</li>
+      <li>Text is stored in a local database in the app's private storage. Android auto backup is turned off, so the history is not copied to cloud backups.</li>
+      <li>Items that look secret (OTP codes, card numbers, tokens, passwords) are recognized on the device and masked on screen. This runs locally and sends nothing.</li>
+      <li>Delete one item, clear the whole history, or uninstall the app to remove the data permanently.</li>
+    </ul>
+
+    <h2>2. Permissions Used</h2>
+    <ul>
+      <li><strong>Display over other apps</strong> to show the bubble and the history panel.</li>
+      <li><strong>Accessibility service (optional)</strong> only to learn where the keyboard is so the bubble can sit above it. QlipBoard does not read screen text, does not read input field contents, and sends no data from this service.</li>
+      <li><strong>Notifications</strong> for the active bubble indicator and update information.</li>
+      <li><strong>Internet</strong> for ads, minimum version check, and notifications.</li>
+    </ul>
+
+    <h2>3. Data Collected by Third-Party Services</h2>
+    <ul>
+      <li><strong>Google AdMob</strong> serves ads and may use the device advertising ID, IP address and ad interaction data. Consent is managed through the UMP form (<em>Privacy Options</em> in Settings when available).</li>
+      <li><strong>Firebase Analytics</strong> records an app-open event with an anonymous installation ID, device model, OS version and app version for anonymous statistics.</li>
+      <li><strong>Firebase Remote Config and Cloud Messaging</strong> for the minimum version check and informational or update notifications.</li>
+      <li><strong>Google Play</strong> for In-App Update and In-App Review.</li>
+    </ul>
+
+    <h2>4. Children</h2>
+    <p>QlipBoard is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+
+    <h2>5. Contact</h2>
+    <p>Privacy questions: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+  </section>
+</div>
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.title = l === 'en'
+      ? 'QlipBoard Privacy Policy'
+      : 'Kebijakan Privasi QlipBoard';
+    document.querySelectorAll('[data-lang]').forEach(function (s) {
+      s.classList.toggle('show', s.getAttribute('data-lang') === l);
+    });
+    document.getElementById('btn-id').classList.toggle('active', l === 'id');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  }
+  if ((navigator.language || '').toLowerCase().indexOf('id') !== 0) setLang('en');
+</script>
+</body>
+</html>
